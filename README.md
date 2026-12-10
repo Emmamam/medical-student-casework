@@ -2,7 +2,7 @@
 
 **从零散问诊，到有依据的中文病历教学作业与A4 Word。**
 
-`medical-student-casework` · 公开版候选 `v1.0.0` · 维护者 [Emmamam](https://github.com/Emmamam)
+`medical-student-casework` · 稳定版 `v1.0.0` · 维护者 [Emmamam](https://github.com/Emmamam)
 
 面向医学生问诊练习和轮转作业：把症状、就诊经过、既往史、查体和检查结果整理为入院记录与首次病程记录，并围绕现有证据写出诊断依据、鉴别诊断、病情评估和诊疗计划。资料缺失时保留未知，不把模板示例或未询问内容写成患者事实。
 
@@ -57,9 +57,27 @@
 
 ## 安装与运行
 
-下载整个仓库，保持文件结构，将目录命名为 `medical-student-casework`，放入所用客户端实际配置的技能目录。此项目原使用环境为用户级 `.codex/skills`；其他版本或客户端的目录和自动发现行为需按其配置确认。
+### 方法一：在 Codex 中直接安装
 
-Windows上可将文件夹放到用户目录下的 `.codex/skills/medical-student-casework/`。确认其中直接包含 `SKILL.md`，而不是多嵌套一层文件夹；在支持该目录的Codex会话里调用上面的名称。无需把GitHub凭据写进技能。
+在支持技能安装器的 Codex 会话中发送：
+
+```text
+请使用 skill-installer 安装 GitHub 技能：仓库 Emmamam/medical-student-casework，技能目录路径是 .，安装名称 medical-student-casework。
+```
+
+安装完成后开启新会话，输入 `$medical-student-casework` 调用。安装器不可用时使用下面的手动方法。
+
+### 方法二：下载 ZIP 手动安装（Windows）
+
+1. 下载[最新版 ZIP](https://github.com/Emmamam/medical-student-casework/releases/latest)并解压。
+2. 将解压出的文件放入 `%USERPROFILE%\.codex\skills\medical-student-casework\`。最终应是 `...\medical-student-casework\SKILL.md`，不要多套一层目录。
+3. 开启新的 Codex 会话，输入 `$medical-student-casework`。
+
+也可在仓库页面选择 **Code → Download ZIP**，但手动安装时要确认 `SKILL.md` 位于技能目录第一层。其他支持技能的客户端请按其自己的技能目录配置安装。安装技能不需要把 GitHub 凭据写入技能文件。
+
+### 先看效果再安装
+
+可先阅读上面的虚构病例[输入](examples/respiratory/input.md)、[整理结果](examples/respiratory/output.md)和[Word预览](examples/respiratory/preview.png)，也可直接下载示例Word。完整限制和验证范围见[验证记录](docs/VALIDATION.md)。
 
 生成Word需要当前运行环境具备文档导出能力。随包的可选导出脚本需要Python 3.10或更新版本及 `python-docx`：
 
@@ -98,4 +116,4 @@ A4纵向、四边2.5 cm、正文宋体五号和自动页码是项目约定，不
 
 示例独立虚构，不是将实际病例换名后的副本；未包含真实病例文档和第三方原始模板。详见[隐私说明](docs/PRIVACY.md)。
 
-本包原创内容使用[MIT License](LICENSE)，版权声明为 2026 Emmamam；规范与引用材料归其来源方，见[来源与授权状态](docs/RIGHTS.md)。当前尚未创建GitHub仓库、标签或Release。
+本包原创内容使用[MIT License](LICENSE)，版权声明为 2026 Emmamam；规范与引用材料归其来源方，见[来源与授权状态](docs/RIGHTS.md)。欢迎通过 GitHub Issues 提交错误、兼容性问题或改进建议；反馈时请勿粘贴真实可识别的病例资料。
