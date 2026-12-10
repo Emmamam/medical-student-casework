@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "example_type": "fully-fictional",
+  "documents": [
+    {
+      "title": "入院记录",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "呼吸内科｜完全虚构教学病例A｜教学作业草稿",
+          "label": "",
+          "indent": false
+        },
+        {
+          "type": "paragraph",
+          "text": "姓名：教学患者A    性别：男    年龄：43岁",
+          "label": "",
+          "indent": false
+        },
+        {
+          "type": "paragraph",
+          "text": "民族、婚姻、出生地及职业：不详。病史陈述者：患者。",
+          "label": "",
+          "indent": false
+        },
+        {
+          "type": "paragraph",
+          "text": "入院日期：2025-04-06上午，具体时刻不详。记录时间：不详。",
+          "label": "",
+          "indent": false
+        },
+        {
+          "type": "heading",
+          "text": "主诉",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "发热、咳嗽、咳黄痰3天。",
+          "label": "",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "现病史",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "患者于2025-04-03出现发热、咳嗽、咳黄痰，最高体温38.7 ℃，无咯血、明显气促及胸痛。入院前未使用抗菌药。症状持续3天，于2025-04-06上午入院进一步诊治。本次就诊血常规示白细胞及中性粒细胞比例升高，CRP升高；胸部CT示右下肺实变。",
+          "label": "",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "发病以来食欲下降，睡眠受咳嗽影响，大小便正常，近期体重变化不详。",
+          "label": "",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "既往史",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "不详。",
+          "label": "平素健康状况：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "否认高血压病、糖尿病及冠心病史，其他无特殊记载。",
+          "label": "疾病史：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "否认肝炎、结核病史。",
+          "label": "传染病史：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "否认手术及外伤史。",
+          "label": "手术、外伤史：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "否认输血史。",
+          "label": "输血史：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "否认药物及食物过敏史。",
+          "label": "过敏史：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "无特殊记载。",
+          "label": "预防接种史：",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "系统回顾",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "发热、咳嗽及咳黄痰，无咯血、明显气促和胸痛。",
+          "label": "呼吸系统：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "无特殊记载。",
+          "label": "循环系统：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "食欲下降，大便正常。",
+          "label": "消化系统：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "小便正常。",
+          "label": "泌尿生殖系统：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "无特殊记载。",
+          "label": "造血系统：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "无特殊记载。",
+          "label": "内分泌与代谢系统：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "无特殊记载。",
+          "label": "肌肉与骨关节系统：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "睡眠受咳嗽影响，其他无特殊记载。",
+          "label": "神经系统：",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "个人史",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "否认吸烟、饮酒史。出生地、居住及职业情况不详，其他接触史无特殊记载。",
+          "label": "",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "婚育史",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "不详。",
+          "label": "",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "家族史",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "无特殊记载。",
+          "label": "",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "体格检查",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "T：38.2 ℃，P：96 次/分，R：20 次/分，BP：128/78 mmHg，SpO₂：96%（未吸氧）。神志清。其他全身查体未实施，暂无记录。",
+          "label": "",
+          "indent": false
+        },
+        {
+          "type": "heading",
+          "text": "专科情况",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "右下肺可闻及湿啰音；其余呼吸专科查体未实施，暂无记录。",
+          "label": "",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "辅助检查",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "2025-04-06，教学医院：WBC 12.8×10⁹/L，中性粒细胞比例84%，CRP 68 mg/L。",
+          "label": "实验室：",
+          "indent": true
+        },
+        {
+          "type": "paragraph",
+          "text": "2025-04-06，教学医院胸部CT：右下肺片状实变影，内见空气支气管征，未见胸腔积液。",
+          "label": "影像：",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "摘要",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "43岁男性，院外起病，发热、咳嗽、咳黄痰3天，无咯血、明显气促和胸痛。入院体温38.2 ℃，未吸氧SpO₂ 96%，神志清，右下肺湿啰音；白细胞、中性粒细胞比例及CRP升高，CT示右下肺实变。支持社区获得性肺炎，病原不明。",
+          "label": "",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "初步诊断",
+          "level": 1
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "社区获得性肺炎（右下肺）。",
+          "label": ""
+        },
+        {
+          "type": "heading",
+          "text": "诊断依据",
+          "level": 1
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "院外出现发热、咳嗽、咳黄痰；右下肺湿啰音；炎症指标升高及新近右下肺实变，三方面证据相互支持。黄痰不能单独确定病原，尚无病原学结果。",
+          "label": ""
+        },
+        {
+          "type": "heading",
+          "text": "鉴别诊断",
+          "level": 1
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "可出现发热、咳嗽和咳痰；但本例有肺部实变，较支持肺炎。结合影像及随访变化区分。",
+          "label": "急性支气管炎："
+        },
+        {
+          "type": "item",
+          "number": 2,
+          "text": "急性发热和呼吸道症状可见于流感或其他病毒感染；黄痰和炎症指标不能排除病毒或混合感染。结合流行病学及有指征的病原检测区分。",
+          "label": "病毒相关肺炎："
+        },
+        {
+          "type": "heading",
+          "text": "病情评估",
+          "level": 1
+        },
+        {
+          "type": "paragraph",
+          "text": "目前神志清，血压、呼吸频率及未吸氧SpO₂无明显异常，但仍有发热。尿素氮等资料不详，不给出完整CURB-65评分；动态关注氧合、意识及循环变化，不据现有资料直接完成重症分层。",
+          "label": "",
+          "indent": true
+        },
+        {
+          "type": "heading",
+          "text": "诊疗计划",
+          "level": 1
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "监测体温、呼吸、SpO₂及进食，结合肾功能、电解质和必要病原检查评价病情及用药条件。",
+          "label": ""
+        },
+        {
+          "type": "item",
+          "number": 2,
+          "text": "由临床医师依据社区获得性肺炎评估选择经验性抗感染和对症治疗，病原结果回报后调整；结合氧合决定是否需氧疗。",
+          "label": ""
+        },
+        {
+          "type": "item",
+          "number": 3,
+          "text": "观察临床反应，若恶化或疗效欠佳，重新评估病原、并发症和其他诊断；按病程安排影像复查。",
+          "label": ""
+        },
+        {
+          "type": "signature"
+        }
+      ]
+    },
+    {
+      "title": "首次病程记录",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "呼吸内科｜完全虚构教学病例A｜教学作业草稿",
+          "label": "",
+          "indent": false
+        },
+        {
+          "type": "paragraph",
+          "text": "教学患者A，男，43岁；2025-04-06上午入院，具体时刻及记录时间不详。",
+          "label": "",
+          "indent": false
+        },
+        {
+          "type": "heading",
+          "text": "一、病例特点",
+          "level": 1
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "院外起病，急性发热、咳嗽、咳黄痰3天，伴食欲下降、睡眠受影响；无咯血、明显气促和胸痛，入院前未使用抗菌药。",
+          "label": ""
+        },
+        {
+          "type": "item",
+          "number": 2,
+          "text": "体温38.2 ℃，P 96 次/分，R 20 次/分，BP 128/78 mmHg，未吸氧SpO₂ 96%，神志清，右下肺湿啰音。",
+          "label": ""
+        },
+        {
+          "type": "item",
+          "number": 3,
+          "text": "白细胞及中性粒细胞比例、CRP升高；CT右下肺实变及空气支气管征，未见胸腔积液。",
+          "label": ""
+        },
+        {
+          "type": "heading",
+          "text": "二、拟诊讨论",
+          "level": 1
+        },
+        {
+          "type": "heading",
+          "text": "初步诊断",
+          "level": 2
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "社区获得性肺炎（右下肺）。",
+          "label": ""
+        },
+        {
+          "type": "heading",
+          "text": "诊断依据",
+          "level": 2
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "急性院外感染样病程、局部湿啰音、炎症指标升高及肺实质浸润相互支持，符合社区获得性肺炎的临床方向。当前资料足以归纳临床诊断，但尚无培养或核酸等病原证据，不直接写成某种细菌肺炎。",
+          "label": ""
+        },
+        {
+          "type": "heading",
+          "text": "鉴别诊断",
+          "level": 2
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "发热、咳嗽和咳痰支持相似临床表现；但支气管炎通常缺少肺实质浸润，本例CT实变使肺炎更受支持。结合影像与临床演变评价，不将咳痰作为唯一诊断依据。",
+          "label": "急性支气管炎："
+        },
+        {
+          "type": "item",
+          "number": 2,
+          "text": "急性发热、咳嗽也可能由病毒感染引起。黄痰、白细胞和CRP升高可提示细菌感染方向，但不能证明细菌病因或排除混合感染。补充接触与流行情况，按临床需要行流感、相关呼吸道病毒检测及痰病原检查。",
+          "label": "病毒相关肺炎及混合感染："
+        },
+        {
+          "type": "heading",
+          "text": "三、病情评估",
+          "level": 1
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "现有血压、意识、呼吸频率和氧合未提示明显不稳定；仍需监测发热、氧合及摄入情况。尿素氮、器官功能和完整影像评估不详，不补造完整严重度评分。",
+          "label": ""
+        },
+        {
+          "type": "heading",
+          "text": "四、诊疗计划",
+          "level": 1
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "动态记录体温、呼吸频率、SpO₂、意识、血压及摄入；查肾功能、电解质等以评价一般情况和药物选择。",
+          "label": ""
+        },
+        {
+          "type": "item",
+          "number": 2,
+          "text": "结合临床需要和采样质量选择痰病原检查及病毒检测，不机械安排全部病原套餐；严重感染或菌血症线索出现时再评价血培养指征。",
+          "label": ""
+        },
+        {
+          "type": "item",
+          "number": 3,
+          "text": "依据严重程度、过敏史、器官功能和当地方案，由临床医师选择经验性抗感染；结合临床及病原结果调整。适当补液、营养和退热处理，不自行指定剂量。",
+          "label": ""
+        },
+        {
+          "type": "item",
+          "number": 4,
+          "text": "病情恶化或治疗反应欠佳时重评病原及并发症，必要时进一步影像或相关专科评估；安排与恢复情况相适应的复诊。",
+          "label": ""
+        },
+        {
+          "type": "signature"
+        }
+      ]
+    },
+    {
+      "title": "作业附注",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "完全虚构病例A｜以下为资料补充及教学写作说明。",
+          "label": "",
+          "indent": false
+        },
+        {
+          "type": "heading",
+          "text": "待补充及待核实信息",
+          "level": 1
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "具体入院与记录时刻、一般资料、体重变化及完整病史。未使用教学预设，没有将未知婚育或家族情况写成正常。",
+          "label": ""
+        },
+        {
+          "type": "item",
+          "number": 2,
+          "text": "呼吸道流行病学、肾功能、电解质、尿素氮和必要病原资料；完善临床需要的全身及呼吸专科查体。",
+          "label": ""
+        },
+        {
+          "type": "heading",
+          "text": "简短写作点评",
+          "level": 1
+        },
+        {
+          "type": "item",
+          "number": 1,
+          "text": "病史、真实查体和影像共同支持诊断；病原未明时保留临床诊断，不用黄痰替代病原检查。",
+          "label": ""
+        },
+        {
+          "type": "item",
+          "number": 2,
+          "text": "只记录已实施的局部查体；未把无明显气促扩大为排除呼吸衰竭或完成重症分层。",
+          "label": ""
+        }
+      ]
+    }
+  ]
+}
